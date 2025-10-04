@@ -1,0 +1,4 @@
+25-09-22 08:57:46.353 : Model path: model_zoo\converse_dncnn.pth
+25-09-22 08:57:46.354 : Params number: 796353
+25-09-22 08:57:46.354 : model_name:converse_dncnn, image sigma:25
+25-09-22 08:57:46.354 : testsets\set12
